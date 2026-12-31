@@ -1,0 +1,256 @@
+2026-12-26 18:32:36.350 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 18:35:04.919 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 18:35:20.108 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 18:36:34.919 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 18:46:48.057 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 18:47:13.969 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 18:47:32.154 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 18:48:43.968 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 18:48:56.505 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 18:49:43.975 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 18:55:53.135 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 18:57:44.005 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 18:58:02.646 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 19:00:44.002 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 19:05:22.378 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 19:10:13.987 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 19:12:42.395 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 19:15:14.003 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 19:19:12.771 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 19:19:43.062 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 19:30:11.059 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 19:30:44.002 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 19:31:56.054 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 19:32:44.002 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 19:32:53.049 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 19:33:44.003 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 19:34:42.465 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 19:35:44.002 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 19:36:26.563 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 19:37:14.005 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 19:40:35.461 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 19:41:14.003 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 19:41:15.062 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 19:43:14.010 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 19:43:41.959 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 19:44:14.002 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 19:45:06.574 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 19:46:14.003 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 19:47:25.772 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 19:48:14.003 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 19:48:55.454 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 19:49:44.020 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 19:51:42.802 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 19:53:36.217 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 19:54:04.798 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 19:54:36.216 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 19:54:47.557 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 19:55:36.217 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 19:56:51.678 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 19:57:36.217 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 19:58:16.285 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 20:00:06.220 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:00:41.968 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 20:01:06.217 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:02:06.848 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 20:03:36.218 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:05:55.207 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 20:07:36.204 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:09:02.568 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 20:09:36.203 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:10:45.463 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 20:11:36.202 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:13:32.280 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 20:14:06.201 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:14:23.134 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 20:16:06.216 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:18:03.367 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 20:19:06.248 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:19:46.842 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 20:21:36.221 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:21:43.445 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 20:23:06.204 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:23:55.180 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 20:24:36.206 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:25:17.942 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 20:26:06.218 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:26:34.130 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Screen(7)
+2026-12-26 20:26:34.737 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA]: [AAAAAAAA: 590, BBBBBBBB: 616]]]
+2026-12-26 20:26:55.619 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 591, BBBBBBBB: 616]]]
+2026-12-26 20:26:55.906 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 20:26:55.917 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 20:27:02.306 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 20:27:02.312 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 20:27:04.571 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 20:27:04.575 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 20:27:36.727 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA]: [AAAAAAAA: 592, BBBBBBBB: 616]]]
+2026-12-26 20:27:36.737 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Disconnected (connectionControllerUpdateConfiguredDevices)
+2026-12-26 20:27:36.737 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Disconnected
+2026-12-26 20:27:36.747 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA]: [AAAAAAAA: 592, BBBBBBBB: 617]]]
+2026-12-26 20:27:39.540 Df UniversalControl[979:2675] [com.apple.universalcontrol:DISC] IDS AAAAAAAA: Device Unavailable
+2026-12-26 20:27:39.541 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Device Unavailable
+2026-12-26 20:29:05.767 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:29:09.273 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Disabled(1)
+2026-12-26 20:29:33.252 Df UniversalControl[979:2675] [com.apple.universalcontrol:PEER] IDS AAAAAAAA: Received Request: Connect CCCCCCCC
+2026-12-26 20:29:33.306 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 593, BBBBBBBB: 617]]]
+2026-12-26 20:29:33.313 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 593, BBBBBBBB: 617]]]
+2026-12-26 20:29:33.436 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA]: [AAAAAAAA: 594, BBBBBBBB: 617]]]
+2026-12-26 20:29:33.441 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA]: [AAAAAAAA: 594, BBBBBBBB: 617]]]
+2026-12-26 20:29:33.444 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Disconnected (connectionControllerUpdateConfiguredDevices)
+2026-12-26 20:29:33.477 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 20:29:33.492 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA]: [AAAAAAAA: 594, BBBBBBBB: 617]]]
+2026-12-26 20:29:33.696 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 595, BBBBBBBB: 617]]]
+2026-12-26 20:29:33.711 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 595, BBBBBBBB: 617]]]
+2026-12-26 20:29:33.720 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 595, BBBBBBBB: 617]]]
+2026-12-26 20:29:33.734 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 595, BBBBBBBB: 619]]]
+2026-12-26 20:29:33.739 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 595, BBBBBBBB: 619]]]
+2026-12-26 20:29:35.870 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 20:29:35.879 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 20:29:38.483 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 20:29:38.490 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 20:30:35.774 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:30:35.776 Df UniversalControl[979:2675] [com.apple.universalcontrol:DISC] IDS AAAAAAAA: Scheduling Device Expiration in 44.999s
+2026-12-26 20:31:00.458 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL User(11)
+2026-12-26 20:34:05.767 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:34:05.767 Df UniversalControl[979:2675] [com.apple.universalcontrol:DISC] IDS AAAAAAAA: Scheduling Device Expiration in 45.000s
+2026-12-26 20:34:17.791 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Screen(7)
+2026-12-26 20:34:26.035 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA]: [AAAAAAAA: 596, BBBBBBBB: 619]]]
+2026-12-26 20:34:26.058 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Disconnected (connectionControllerUpdateConfiguredDevices)
+2026-12-26 20:34:26.058 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Disconnected
+2026-12-26 20:34:26.085 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA]: [AAAAAAAA: 596, BBBBBBBB: 620]]]
+2026-12-26 20:34:26.086 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 597, BBBBBBBB: 620]]]
+2026-12-26 20:34:26.191 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 597, BBBBBBBB: 620]]]
+2026-12-26 20:34:26.221 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 597, BBBBBBBB: 620]]]
+2026-12-26 20:34:26.543 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 20:34:26.550 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 20:35:05.772 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:35:05.776 Df UniversalControl[979:2675] [com.apple.universalcontrol:DISC] IDS AAAAAAAA: Scheduling Device Expiration in 44.999s
+2026-12-26 20:35:50.789 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Device Unavailable
+2026-12-26 20:35:50.811 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Disconnected (connectionControllerUpdateConfiguredDevices)
+2026-12-26 20:35:50.812 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Disconnected
+2026-12-26 20:36:03.096 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Screen(7)
+2026-12-26 20:36:03.261 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA]: [AAAAAAAA: 598, BBBBBBBB: 621]]]
+2026-12-26 20:36:03.296 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 598, BBBBBBBB: 622]]]
+2026-12-26 20:36:03.298 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 598, BBBBBBBB: 622]]]
+2026-12-26 20:36:03.300 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 20:36:03.308 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 20:37:06.193 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:37:06.193 Df UniversalControl[979:2675] [com.apple.universalcontrol:DISC] IDS AAAAAAAA: Scheduling Device Expiration in 45.000s
+2026-12-26 20:37:22.525 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Screen(7)
+2026-12-26 20:37:58.304 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 20:37:58.312 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 20:40:06.194 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:40:06.194 Df UniversalControl[979:2675] [com.apple.universalcontrol:DISC] IDS AAAAAAAA: Scheduling Device Expiration in 45.000s
+2026-12-26 20:40:20.605 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Screen(7)
+2026-12-26 20:41:19.717 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 20:41:19.734 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 20:42:55.558 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 20:42:55.561 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 20:45:17.268 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 20:45:17.290 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 20:46:36.194 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:46:36.211 Df UniversalControl[979:2675] [com.apple.universalcontrol:DISC] IDS AAAAAAAA: Scheduling Device Expiration in 44.996s
+2026-12-26 20:47:21.217 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Device Unavailable
+2026-12-26 20:47:21.287 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Disconnected (connectionControllerUpdateConfiguredDevices)
+2026-12-26 20:47:21.287 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Disconnected
+2026-12-26 20:47:26.402 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA]: [AAAAAAAA: 599, BBBBBBBB: 622]]]
+2026-12-26 20:47:26.442 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA]: [AAAAAAAA: 599, BBBBBBBB: 623]]]
+2026-12-26 20:47:26.915 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL User(11)
+2026-12-26 20:47:26.947 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 599, BBBBBBBB: 624]]]
+2026-12-26 20:47:26.948 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 599, BBBBBBBB: 624]]]
+2026-12-26 20:47:26.949 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 20:47:26.954 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 20:47:28.570 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 20:47:28.583 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 20:49:47.155 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 20:49:47.159 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 20:50:02.986 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 20:50:02.995 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 20:52:06.167 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:52:06.167 Df UniversalControl[979:2675] [com.apple.universalcontrol:DISC] IDS AAAAAAAA: Scheduling Device Expiration in 45.000s
+2026-12-26 20:52:34.402 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 20:52:34.409 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 20:52:38.664 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL User(11)
+2026-12-26 20:53:36.171 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:53:36.171 Df UniversalControl[979:2675] [com.apple.universalcontrol:DISC] IDS AAAAAAAA: Scheduling Device Expiration in 45.000s
+2026-12-26 20:54:16.680 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL User(11)
+2026-12-26 20:56:20.844 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 20:56:20.853 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 20:56:25.335 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 20:56:25.341 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 20:57:06.178 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 20:57:06.178 Df UniversalControl[979:2675] [com.apple.universalcontrol:DISC] IDS AAAAAAAA: Scheduling Device Expiration in 45.000s
+2026-12-26 20:57:51.187 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Device Unavailable
+2026-12-26 20:57:51.204 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Disconnected (connectionControllerUpdateConfiguredDevices)
+2026-12-26 20:57:51.204 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Disconnected
+2026-12-26 20:58:52.598 Df UniversalControl[979:2675] [com.apple.universalcontrol:PEER] IDS AAAAAAAA: Received Request: Connect DDDDDDDD
+2026-12-26 20:58:52.640 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Screen(7)
+2026-12-26 20:58:52.672 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA]: [AAAAAAAA: 600, BBBBBBBB: 624]]]
+2026-12-26 20:58:52.675 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA]: [AAAAAAAA: 600, BBBBBBBB: 625]]]
+2026-12-26 20:58:52.783 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA]: [AAAAAAAA: 600, BBBBBBBB: 625]]]
+2026-12-26 20:58:52.820 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 600, BBBBBBBB: 626]]]
+2026-12-26 20:58:52.821 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 600, BBBBBBBB: 626]]]
+2026-12-26 20:58:52.822 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 20:58:52.832 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 20:58:53.069 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 600, BBBBBBBB: 626]]]
+2026-12-26 21:00:06.174 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 21:00:06.177 Df UniversalControl[979:2675] [com.apple.universalcontrol:DISC] IDS AAAAAAAA: Scheduling Device Expiration in 44.999s
+2026-12-26 21:00:51.185 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Device Unavailable
+2026-12-26 21:00:51.194 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Disconnected (connectionControllerUpdateConfiguredDevices)
+2026-12-26 21:00:51.194 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Disconnected
+2026-12-26 21:01:34.089 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL User(11)
+2026-12-26 21:01:34.162 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA]: [AAAAAAAA: 601, BBBBBBBB: 627]]]
+2026-12-26 21:01:34.186 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 601, BBBBBBBB: 628]]]
+2026-12-26 21:01:34.188 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 601, BBBBBBBB: 628]]]
+2026-12-26 21:01:34.189 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 21:01:34.197 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 21:02:36.172 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 21:02:36.174 Df UniversalControl[979:2675] [com.apple.universalcontrol:DISC] IDS AAAAAAAA: Scheduling Device Expiration in 44.999s
+2026-12-26 21:02:39.245 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL User(11)
+2026-12-26 21:03:36.164 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 21:03:36.164 Df UniversalControl[979:2675] [com.apple.universalcontrol:DISC] IDS AAAAAAAA: Scheduling Device Expiration in 45.000s
+2026-12-26 21:03:44.631 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL User(11)
+2026-12-26 21:04:36.168 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 21:04:36.169 Df UniversalControl[979:2675] [com.apple.universalcontrol:DISC] IDS AAAAAAAA: Scheduling Device Expiration in 45.000s
+2026-12-26 21:04:48.516 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Screen(7)
+2026-12-26 21:10:06.170 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 21:10:06.172 Df UniversalControl[979:2675] [com.apple.universalcontrol:DISC] IDS AAAAAAAA: Scheduling Device Expiration in 44.998s
+2026-12-26 21:10:16.644 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL User(11)
+2026-12-26 21:11:06.169 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 21:11:06.169 Df UniversalControl[979:2675] [com.apple.universalcontrol:DISC] IDS AAAAAAAA: Scheduling Device Expiration in 45.000s
+2026-12-26 21:11:20.240 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL User(11)
+2026-12-26 21:12:06.165 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 21:12:06.165 Df UniversalControl[979:2675] [com.apple.universalcontrol:DISC] IDS AAAAAAAA: Scheduling Device Expiration in 45.000s
+2026-12-26 21:12:26.601 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL User(11)
+2026-12-26 21:15:33.121 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 21:15:33.145 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 21:16:27.711 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 21:16:27.727 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 21:19:36.170 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 21:19:36.171 Df UniversalControl[979:2675] [com.apple.universalcontrol:DISC] IDS AAAAAAAA: Scheduling Device Expiration in 45.000s
+2026-12-26 21:19:42.428 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 21:19:42.437 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 21:19:44.350 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL User(11)
+2026-12-26 21:21:36.170 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 21:21:36.171 Df UniversalControl[979:2675] [com.apple.universalcontrol:DISC] IDS AAAAAAAA: Scheduling Device Expiration in 44.999s
+2026-12-26 21:22:09.041 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Screen(7)
+2026-12-26 21:23:06.167 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Lost SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>
+2026-12-26 21:23:06.167 Df UniversalControl[979:2675] [com.apple.universalcontrol:DISC] IDS AAAAAAAA: Scheduling Device Expiration in 45.000s
+2026-12-26 21:23:51.178 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Device Unavailable
+2026-12-26 21:23:51.202 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Disconnected (connectionControllerUpdateConfiguredDevices)
+2026-12-26 21:23:51.202 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Disconnected
+2026-12-26 21:24:35.879 Df UniversalControl[979:2675] [com.apple.universalcontrol:LINK] IDS AAAAAAAA: Device Found SF <BLE DuetSync WiFiP2P Owner PairingMode LocalDevice MeDeviceIsMe MultiUserDevice>, Md Mac0,0, SV 700, AL Screen(7)
+2026-12-26 21:24:36.156 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA]: [AAAAAAAA: 602, BBBBBBBB: 629]]]
+2026-12-26 21:24:36.189 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 602, BBBBBBBB: 630]]]
+2026-12-26 21:24:36.191 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 602, BBBBBBBB: 630]]]
+2026-12-26 21:24:36.543 Df UniversalControl[979:2675] [com.apple.universalcontrol:SYNC] IDS AAAAAAAA: Remote Connected Devices: [[[AAAAAAAA,BBBBBBBB]: [AAAAAAAA: 602, BBBBBBBB: 630]]]
+2026-12-26 21:24:36.545 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 21:24:36.552 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 21:24:38.120 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 21:24:38.131 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 21:24:40.075 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 21:24:40.080 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 21:26:43.953 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 21:26:43.960 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
+2026-12-26 21:29:08.705 Df UniversalControl[979:2675] [com.apple.universalcontrol:EVNT] IDS AAAAAAAA: Connected
+2026-12-26 21:29:08.710 Df UniversalControl[979:2675] [com.apple.universalcontrol:CONN] IDS AAAAAAAA: Connected
