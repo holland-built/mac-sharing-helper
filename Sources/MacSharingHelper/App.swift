@@ -1,5 +1,6 @@
 import AppKit
 import HelperCore
+import IOKit.pwr_mgt
 import ServiceManagement
 import UserNotifications
 
@@ -35,6 +36,8 @@ final class Helper: NSObject, NSApplicationDelegate, NSMenuDelegate {
             options: .userInitiatedAllowingIdleSystemSleep, reason: "Keeping Universal Control connected")
         rules.paused = UserDefaults.standard.bool(forKey: "paused")
         rules.keepAwake = UserDefaults.standard.bool(forKey: "keepAwake")
+        rules.lightScreen = UserDefaults.standard.bool(forKey: "lightScreen")
+        rules.screenDark = CGDisplayIsAsleep(CGMainDisplayID()) != 0
         do { log = try DropLog(file: file) } catch { saveProblem = true }
 
         let menu = NSMenu()
@@ -45,10 +48,12 @@ final class Helper: NSObject, NSApplicationDelegate, NSMenuDelegate {
         let center = NSWorkspace.shared.notificationCenter
         center.addObserver(self, selector: #selector(willSleep), name: NSWorkspace.willSleepNotification, object: nil)
         center.addObserver(self, selector: #selector(didWake), name: NSWorkspace.didWakeNotification, object: nil)
+        center.addObserver(self, selector: #selector(screenSlept), name: NSWorkspace.screensDidSleepNotification, object: nil)
+        center.addObserver(self, selector: #selector(screenWoke), name: NSWorkspace.screensDidWakeNotification, object: nil)
         UNUserNotificationCenter.current().requestAuthorization(options: [.alert]) { _, _ in }
 
         awake = Awake { [weak self] in self?.refresh() }
-        nudger = Nudger { [weak self] in self?.refresh() }
+        nudger = Nudger { [weak self] in self?.refresh() } onSignal: { [weak self] in self?.lightScreen() }
         reader = LogReader { [weak self] in self?.read($0, isNew: $1) } onProblem: { [weak self] in
             guard let self, logProblem != $0 else { return }
             logProblem = $0
@@ -58,6 +63,7 @@ final class Helper: NSObject, NSApplicationDelegate, NSMenuDelegate {
     }
 
     func applicationWillTerminate(_ notification: Notification) {
+        nudger.listen(false)
         nudger.run(false)
         awake.hold(false)
         reader.stop()
@@ -99,7 +105,9 @@ final class Helper: NSObject, NSApplicationDelegate, NSMenuDelegate {
 
     private func refresh() {
         guard let nudger else { return }
+        nudger.listen(rules.shouldListen)
         nudger.run(rules.shouldNudge)
+        if rules.takeSignal(ready: nudger.ready) { nudger.signal() }
         awake.hold(rules.shouldStayAwake(pluggedIn: Awake.pluggedIn))
         let image = NSImage(systemSymbolName: status.symbol, accessibilityDescription: nil)
         image?.isTemplate = true
@@ -121,6 +129,8 @@ final class Helper: NSObject, NSApplicationDelegate, NSMenuDelegate {
         let stayAwake = add(menu, "Keep This Mac Awake", #selector(toggleAwake))
         stayAwake.state = rules.keepAwake ? .on : .off
         if rules.keepAwake, !Awake.pluggedIn { stayAwake.title = "Keep This Mac Awake (when plugged in)" }
+        let light = add(menu, "Light This Screen With the Other Mac", #selector(toggleLight))
+        light.state = rules.lightScreen ? .on : .off
         add(menu, "Show All Drops", #selector(showLog)).isEnabled = !(log?.drops.isEmpty ?? true)
         let login = add(menu, "Open at Login", #selector(toggleLogin))
         switch SMAppService.mainApp.status {
@@ -157,6 +167,12 @@ final class Helper: NSObject, NSApplicationDelegate, NSMenuDelegate {
     @objc private func toggleAwake() {
         rules.keepAwake.toggle()
         UserDefaults.standard.set(rules.keepAwake, forKey: "keepAwake")
+        refresh()
+    }
+
+    @objc private func toggleLight() {
+        rules.lightScreen.toggle()
+        UserDefaults.standard.set(rules.lightScreen, forKey: "lightScreen")
         refresh()
     }
 
@@ -210,6 +226,30 @@ final class Helper: NSObject, NSApplicationDelegate, NSMenuDelegate {
     }
 
     @objc private func quit() { NSApp.terminate(nil) }
+
+    @objc private func screenSlept() {
+        rules.screenDark = true
+        refresh()
+    }
+
+    @objc private func screenWoke() {
+        rules.screenWoke()
+        refresh()
+    }
+
+    private func lightScreen() {
+        guard rules.shouldLight(stillDark: CGDisplayIsAsleep(CGMainDisplayID()) != 0) else { return }
+        var id: IOPMAssertionID = 0
+        if IOPMAssertionDeclareUserActivity("Light This Screen" as CFString, kIOPMUserActiveLocal, &id) == kIOReturnSuccess {
+            // Held for 5 seconds, as Apple's caffeinate does, so the screen has time to light. Its own timer then runs.
+            Task {
+                try? await Task.sleep(for: .seconds(5))
+                IOPMAssertionRelease(id)
+            }
+            rules.litScreen()
+            refresh()
+        }
+    }
 
     @objc private func willSleep() {
         rules.sleep()

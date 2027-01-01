@@ -13,6 +13,7 @@ It is an experiment. Nobody has proven yet that the Bluetooth signal prevents dr
 | See if the Macs are connected | Look at the menu bar icon. A keyboard means yes, a triangle means they dropped or something needs fixing. Click it to see which |
 | See when they dropped | Click the icon, then **Show All Drops** |
 | Stop a plugged-in Mac going to sleep | Click **Keep This Mac Awake** |
+| Light this screen when the other one comes on | Turn on **Light This Screen With the Other Mac** here. It starts off |
 | Get a new version | Click **Check for Updates** |
 | Stop the signal and the alerts for a while | Click **Pause** |
 
@@ -43,9 +44,12 @@ It is an experiment. Nobody has proven yet that the Bluetooth signal prevents dr
 | Part | How |
 |---|---|
 | Bluetooth signal | Sends a half-second signal about every 8 seconds, hoping macOS then restarts its own "I'm nearby" signal. The idea comes from [Beacon](https://github.com/dhirnitish/beacon) |
+| Screen lighting | When a screen comes on, the helper sends a second Bluetooth signal for about five seconds. Only Macs with the switch on listen, and only while awake with a dark screen. Pause stops both sending and listening. Each screen keeps its usual timer |
 | Counting drops | Reads the Mac's own Universal Control log. It never changes it |
 | Updates | Contacts GitHub only when you click. A new copy is used only if it was signed with the same key as the one you have |
 | Privacy | No account and no tracking. The drop list stays on your Mac |
+
+Anyone nearby could imitate the signal. The most it can do is light a dark screen. If the screen just went dark, the Mac may still be unlocked.
 
 It cannot wake a Mac that is already asleep, unlock one, or keep one awake with the lid closed and no monitor.
 
