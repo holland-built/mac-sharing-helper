@@ -158,3 +158,65 @@ private func line(_ clock: String, _ category: String, _ message: String, device
     rules.wake()
     #expect(rules.shouldStayAwake(pluggedIn: true))
 }
+
+@Test func screenSignalWaitsForBothKindsOfWakeAndSendsOnce() {
+    var rules = Rules()
+    let now = Date.now
+    rules.sleep()
+    rules.screenWoke(at: now)
+    #expect(rules.takeSignal(ready: true, at: now) == false)
+    rules.wake(at: now)
+    #expect(rules.takeSignal(ready: false, at: now) == false)
+    #expect(rules.takeSignal(ready: true, at: now + 15) == true)
+    #expect(rules.takeSignal(ready: true, at: now + 15) == false)
+}
+
+@Test func staleAndPausedSignalsAreDropped() {
+    var rules = Rules()
+    let now = Date.now
+    rules.screenWoke(at: now)
+    #expect(rules.takeSignal(ready: true, at: now + 16) == false)
+    rules.screenWoke(at: now)
+    rules.paused = true
+    #expect(rules.takeSignal(ready: true, at: now) == false)
+    rules.paused = false
+    #expect(rules.takeSignal(ready: true, at: now) == false)
+    rules.paused = true
+    rules.screenWoke(at: now)
+    rules.paused = false
+    #expect(rules.takeSignal(ready: true, at: now) == false)
+}
+
+@Test func onlyListenWhileDarkAndEnabled() {
+    var rules = Rules()
+    rules.screenDark = true
+    #expect(!rules.shouldListen)
+    rules.lightScreen = true
+    #expect(rules.shouldListen)
+    rules.sleep()
+    #expect(!rules.shouldListen)
+    rules.wake()
+    rules.paused = true
+    #expect(!rules.shouldListen)
+    #expect(!rules.shouldLight(stillDark: true))
+    rules.paused = false
+    #expect(!rules.shouldLight(stillDark: false))
+    rules.screenWoke()
+    #expect(!rules.shouldListen)
+    #expect(!rules.shouldLight(stillDark: true))
+}
+
+@Test func lightOnceAndDoNotEcho() {
+    var rules = Rules()
+    let now = Date.now
+    rules.lightScreen = true
+    rules.screenDark = true
+    #expect(rules.shouldLight(stillDark: true))
+    rules.litScreen(at: now)
+    #expect(!rules.shouldLight(stillDark: true))
+    rules.screenWoke(at: now + 9)
+    #expect(rules.takeSignal(ready: true, at: now + 9) == false)
+    rules.screenDark = true
+    rules.screenWoke(at: now + 11)
+    #expect(rules.takeSignal(ready: true, at: now + 11) == true)
+}
